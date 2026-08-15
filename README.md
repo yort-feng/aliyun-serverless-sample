@@ -1,3 +1,5 @@
+
+
 # Reflection
 An example of web application, it demonstrates how to setup your own Serverless Application by using Function, Tablestore(OTS), Api-gateway and OSS, all of them are provided by Alibaba Cloud.
 ## Quick Start
@@ -16,7 +18,7 @@ An example of web application, it demonstrates how to setup your own Serverless 
         ```
 4. **Create a Table Store Instance and Table, [the table store address of Aliyun](https://ots.console.aliyun.com)**
     - Create Instance, the default name is serverless, if you'd like to change it, you need to replace the EnvironmentVariables.InstanceName of the template.yml with yours.
-    - Create Table, the defualt name is reflection, if you'd like to change it, you need to replace the EnvironmentVariables.InstanceName of the template.yml with yours.
+    - Create Table, the defualt name is reflection, if you'd like to change it, you need to replace the EnvironmentVariables.TableName of the template.yml with yours.
     - Add primary keys, id's type is autoIncrement
             company
               Type: INTEGER
@@ -70,7 +72,3 @@ An example of web application, it demonstrates how to setup your own Serverless 
     /Users/xxx/.ide_home/bin/ide start
     ```
     - Create Workspace, File -> Create Workspace, choose the host you've created and then input the workspace name you'd to create.
-    
-    
-    
-
